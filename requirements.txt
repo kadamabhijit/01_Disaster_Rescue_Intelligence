@@ -1,0 +1,6 @@
+# Versions used for the reproducible local verification recorded in README.md.
+# Install with: python -m pip install -r requirements.txt
+scikit-learn==1.8.0
+joblib==1.5.3
+pytest==9.0.2
+pymavlink==2.4.50
